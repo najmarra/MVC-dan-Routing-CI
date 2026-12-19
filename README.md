@@ -122,7 +122,9 @@ Akun berikut dibuat otomatis oleh `database/db_shopease.sql`. Silakan ganti emai
 ### Halaman Home & Katalog
 | Home | Katalog Produk |
 |---|---|
-| ![Halaman Home](docs/screenshots/home.png) | ![Katalog Produk](docs/screenshots/catalog.png) |
+| ![Halaman Home](<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/1001e6af-6712-4afb-b778-c26945c69c3b" />
+) | ![Katalog Produk](<img width="1901" height="908" alt="image" src="https://github.com/user-attachments/assets/efa478b9-8714-43c3-ac29-4185a5028858" />
+) |
 
 ### Keranjang & Checkout
 | Keranjang | Checkout |
