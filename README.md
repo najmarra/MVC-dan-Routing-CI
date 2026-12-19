@@ -119,27 +119,23 @@ Akun berikut dibuat otomatis oleh `database/db_shopease.sql`. Silakan ganti emai
 
 ## Screenshot Aplikasi
 
-### Halaman Home & Katalog
-| Home | Katalog Produk |
-|---|---|
-| ![Halaman Home]<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/1001e6af-6712-4afb-b778-c26945c69c3b" />
- | ![Katalog Produk]<img width="1901" height="908" alt="image" src="https://github.com/user-attachments/assets/efa478b9-8714-43c3-ac29-4185a5028858" />
- |
+### Halaman Home 
+<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/1001e6af-6712-4afb-b778-c26945c69c3b" />
 
-### Keranjang & Checkout
-| Keranjang | Checkout |
-|---|---|
-| ![Keranjang Belanja](docs/screenshots/cart.png) | ![Checkout](docs/screenshots/checkout.png) |
+### Halaman Katalog
+<img width="1901" height="908" alt="image" src="https://github.com/user-attachments/assets/efa478b9-8714-43c3-ac29-4185a5028858" />
 
-### Riwayat Pesanan & Upload Pembayaran
-| Riwayat Pesanan | Upload Bukti Pembayaran |
-|---|---|
-| ![Riwayat Pesanan](docs/screenshots/orders.png) | ![Upload Pembayaran](docs/screenshots/payment-upload.png) |
+### Keranjang 
+<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/915d1ce5-c044-4e00-a8ab-f23eae17e8bf" />
+
+### Checkout
+<img width="1902" height="915" alt="image" src="https://github.com/user-attachments/assets/a5f82c1b-23ed-4afd-8d58-5bd9cc0e9153" />
+
+### Riwayat Pesanan 
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/f9af3049-356d-4e08-9ebd-334f8a5248c9" />
 
 ### Dashboard Admin & Grafik
-| Dashboard Admin | Grafik Penjualan |
-|---|---|
-| ![Dashboard Admin](docs/screenshots/admin-dashboard.png) | ![Grafik Penjualan](docs/screenshots/sales-chart.png) |
+<img width="1895" height="907" alt="image" src="https://github.com/user-attachments/assets/587b4fa5-a800-4868-a079-317ce3e0ebb4" />
 
 ---
 
