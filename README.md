@@ -123,19 +123,19 @@ Akun berikut dibuat otomatis oleh `database/db_shopease.sql`. Silakan ganti emai
 <img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/1001e6af-6712-4afb-b778-c26945c69c3b" />
 
 ### Halaman Katalog
-<img width="1901" height="908" alt="image" src="https://github.com/user-attachments/assets/efa478b9-8714-43c3-ac29-4185a5028858" />
+<img width="1897" height="911" alt="image" src="https://github.com/user-attachments/assets/0a0675d3-d325-4a66-9f47-8b950034cf47" />
 
 ### Keranjang 
-<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/915d1ce5-c044-4e00-a8ab-f23eae17e8bf" />
+<img width="1900" height="911" alt="image" src="https://github.com/user-attachments/assets/12a30658-c85d-4ece-9cf1-30b168f73751" />
 
 ### Checkout
-<img width="1902" height="915" alt="image" src="https://github.com/user-attachments/assets/a5f82c1b-23ed-4afd-8d58-5bd9cc0e9153" />
+<img width="1901" height="882" alt="image" src="https://github.com/user-attachments/assets/a3bb472f-f559-484d-ba6d-9b427305d1a7" />
 
 ### Riwayat Pesanan 
-<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/f9af3049-356d-4e08-9ebd-334f8a5248c9" />
+<img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/b5558b16-06bc-4d86-96ab-0ca0bcdfcb41" />
 
 ### Dashboard Admin & Grafik
-<img width="1895" height="907" alt="image" src="https://github.com/user-attachments/assets/587b4fa5-a800-4868-a079-317ce3e0ebb4" />
+<img width="1900" height="908" alt="image" src="https://github.com/user-attachments/assets/10ac1d2d-efe7-4abb-956c-524ab34536e5" />
 
 ---
 
